@@ -1,0 +1,64 @@
+{
+  "merchant": {
+    "name": "Demo Electronics Store",
+    "return_window_days": 7,
+    "currency": "INR"
+  },
+  "products": [
+    {
+      "id": "sku_001",
+      "name": "Wireless Earbuds Pro",
+      "category": "electronics",
+      "price": 2499.0,
+      "stock": 42,
+      "margin_percent": 35,
+      "max_discount_percent": 15,
+      "description": "Noise-cancelling wireless earbuds with 30hr battery life."
+    },
+    {
+      "id": "sku_002",
+      "name": "Earbuds Charging Case",
+      "category": "electronics",
+      "price": 399.0,
+      "stock": 120,
+      "margin_percent": 50,
+      "max_discount_percent": 10,
+      "description": "Replacement/spare charging case, compatible with Wireless Earbuds Pro."
+    },
+    {
+      "id": "sku_003",
+      "name": "USB-C Fast Charger 65W",
+      "category": "electronics",
+      "price": 1299.0,
+      "stock": 0,
+      "margin_percent": 40,
+      "max_discount_percent": 10,
+      "description": "65W GaN fast charger. Currently out of stock — used to demo graceful failure handling."
+    },
+    {
+      "id": "sku_004",
+      "name": "Laptop Sleeve 14-inch",
+      "category": "accessories",
+      "price": 899.0,
+      "stock": 60,
+      "margin_percent": 55,
+      "max_discount_percent": 20,
+      "description": "Padded neoprene sleeve, fits most 14-inch laptops."
+    },
+    {
+      "id": "sku_005",
+      "name": "Portable SSD 1TB",
+      "category": "electronics",
+      "price": 5999.0,
+      "stock": 15,
+      "margin_percent": 22,
+      "max_discount_percent": 8,
+      "description": "USB-C portable SSD, 1TB, read speeds up to 1050MB/s."
+    }
+  ],
+  "co_purchase_map": {
+    "sku_001": ["sku_002", "sku_003"],
+    "sku_004": ["sku_005"],
+    "sku_005": ["sku_004"]
+  }
+}
